@@ -123,6 +123,7 @@ A curated list of peer-to-peer, federated, and local-first protocols, applicatio
 ### Media Streaming & Publishing
 - [Castopod](https://castopod.org/) - Self-hosted podcast hosting with ActivityPub federation.
 - [Funkwhale](https://funkwhale.audio/) - A community-driven project that lets you listen and share music and audio within a decentralized, open network.
+- [Kinpage](https://github.com/puremixlab/kinpage) - Native Windows desktop app for local-first blogging, IPFS/IPNS and ENS site publishing, and offline RSS/ENS feed reading with a bundled Kubo node.
 - [Mediagoblin](https://mediagoblin.org/) - A free software media publishing platform alternative to Flickr, YouTube, SoundCloud.
 - [Owncast](https://owncast.online/) - Self-hosted live video streaming with ActivityPub federation.
 - [PeerTube](https://joinpeertube.org/) - Decentralized federated video streaming platform using P2P, ActivityPub and WebTorrent.
