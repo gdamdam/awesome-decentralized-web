@@ -110,6 +110,7 @@
  "Radicle": {
   "exempt": "hosted on the Radicle network itself"
  },
+ "Rayfish": "rayfish/rayfish",
  "Reticulum": "markqvist/Reticulum",
  "Retroshare": "RetroShare/RetroShare",
  "Scuttlebutt": "ssbc/scuttlebutt-protocol-guide",
