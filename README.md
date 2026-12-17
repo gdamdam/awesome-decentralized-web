@@ -62,6 +62,7 @@ A curated list of peer-to-peer, federated, and local-first protocols, applicatio
 - [Iroh](https://www.iroh.computer/) - A toolkit for direct peer-to-peer connectivity: QUIC hole-punching, content-addressed blobs and document sync.
 - [libp2p](https://libp2p.io/) - A modular peer-to-peer networking stack, the connectivity layer used by IPFS and many other decentralized projects.
 - [Named Data Networking](https://named-data.net/) - A content-centric Internet architecture with active research implementations such as NFD.
+- [Rayfish](https://rayfish.xyz/) - Peer-to-peer mesh VPN over Iroh with DHT discovery, cryptographic IPv6 addressing, and no central control server.
 - [WebRTC](https://www.w3.org/TR/webrtc/) - W3C Recommendation (2021, with companion IETF RFCs) for direct browser-to-browser media and data channels; peers still need an application-provided signaling channel and commonly STUN/TURN servers to establish connections.
 - [Yggdrasil](https://yggdrasil-network.github.io/) - An end-to-end encrypted IPv6 overlay network that scales without central coordination.
 
