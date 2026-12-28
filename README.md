@@ -142,6 +142,7 @@ A curated list of peer-to-peer, federated, and local-first protocols, applicatio
 - [Tox](https://tox.chat/) - Serverless peer-to-peer encrypted messaging protocol and implementations (its own documentation notes it has not been independently audited).
 
 ### Code & Collaboration
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0), local-first multiplayer team chat workspace where local AI coding agents keep code, memory, and credentials on each member's own machine.
 - [Darcs](http://darcs.net/) - Free and open source cross-platform distributed version control system.
 - [Forgejo](https://forgejo.org/) - Self-hosted software forge (Gitea fork) implementing ActivityPub-based federation via ForgeFed.
 - [Pijul](https://pijul.org/) - A free and open source (GPL2) distributed version control system.
